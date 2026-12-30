@@ -1,4 +1,1 @@
 # byte-golf-swap-case
-[![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e?ref=wtxbaxzn) [![rank](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e/reid01-code/byte-golf-swap-case/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e?ref=wtxbaxzn) [![reward](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e/reid01-code/byte-golf-swap-case/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e?ref=wtxbaxzn)
-
-Swap ASCII case byte-wise. `node main.ts` (.in→.out, else stdin→stdout). [Bounty](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e?ref=wtxbaxzn)
